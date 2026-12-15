@@ -18,7 +18,7 @@
     {
       "binding": "DB",
       "database_name": "lootvia-db",
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+      "database_id": "793ff849-69a5-4fd8-8ba0-099264f73a68"
     }
   ]
 }

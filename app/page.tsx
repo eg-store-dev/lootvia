@@ -47,7 +47,7 @@ export default function Home() {
 
   const cartCount = cart.reduce((sum, line) => sum + line.quantity, 0);
   const subtotal = cart.reduce((sum, line) => sum + line.product.price * line.quantity, 0);
-  const money = (usd: number) => rate ? "৳" + Math.round(usd * rate * 1.03).toLocaleString("en-BD") : "$" + usd.toFixed(2);
+  const money = (usd: number) => rate ? "৳" + Math.round(usd * (rate + 2)).toLocaleString("en-BD") : "$" + usd.toFixed(2);
 
   return (
     <main>
